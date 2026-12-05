@@ -1,0 +1,6 @@
+{
+  "name": "JK Cement Ujjain Plant - Canteen Management System",
+  "description": "Smart industrial canteen and mess management portal for JK Cement Ujjain Plant featuring role-based meal booking, weekly menus, kitchen headcount, billing, UPI payments, and Excel/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
